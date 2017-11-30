@@ -16,7 +16,7 @@ Cuộc sống ngày càng bận rộn và mệt mỏi, nhiều người đã l�
 
 Một yếu tố quan trọng khi thiết kế nội thất sân vườn cho hợp lý nhất đó là việc phân bổ không gian chung và không gian riêng cho khách hàng, bởi tuy là sân vườn rộng lớn nhưng khi tụ tập, gặp gỡ bạn bè, người thân, yếu tố riêng tư và sở thích khác biệt cần được chú trọng.
 
-Điểm nhấn của phong cách thiết kế nội thất quán cafe sần vườn được thể hiện qua việc lợi dụng thiên nhiên trong việc sử dụng nhiều cây, hoa, thác nước, hồ nước nhân tạo. Kết hợp cùng với sự hài hòa của ánh sáng tự nhiên là một điều vô cùng tuyệt vời cho không gian của quán.
+Điểm nhấn của phong cách [thiết kế nội thất quán cafe](https://thietkenoingoaithat.org/bang-bao-gia-dich-vu-thiet-ke-noi-that-quan-cafe/) sần vườn được thể hiện qua việc lợi dụng thiên nhiên trong việc sử dụng nhiều cây, hoa, thác nước, hồ nước nhân tạo. Kết hợp cùng với sự hài hòa của ánh sáng tự nhiên là một điều vô cùng tuyệt vời cho không gian của quán.
 
 Việc thưởng thức cafe của khách hàng sẽ vô cùng lý thú khi được ngắm nhìn cây hoa, phong cảnh và nghe tiếng nước chảy, kết hợp cùng làn gió thoảng mát dịu chắc chắn sẽ giúp khách hàng của bạn xua đi hết những mệt mỏi của những ngày dài làm việc bí bách. Ngày càng có nhiều khách hàng ưa thích những quán cafe có phong cách thiết kế sân vườn, họ thường ấn tượng và trở lại vào những lần tiếp theo.
 
